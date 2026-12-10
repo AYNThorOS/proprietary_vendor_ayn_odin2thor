@@ -72,6 +72,7 @@ PRODUCT_COPY_FILES += \
     vendor/ayn/odin2thor/proprietary/vendor/firmware/adsp_dtb.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/adsp_dtb.b02 \
     vendor/ayn/odin2thor/proprietary/vendor/firmware/adsp_dtb.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/adsp_dtb.mdt \
     vendor/ayn/odin2thor/proprietary/vendor/firmware/aw883xx_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw883xx_acf.bin \
+    vendor/ayn/odin2thor/proprietary/vendor/firmware/kiwi/amss20.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/kiwi/amss20.bin \
     vendor/ayn/odin2thor/proprietary/vendor/firmware/mcuapp_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mcuapp_firmware.bin
 
 PRODUCT_COPY_FILES += \
